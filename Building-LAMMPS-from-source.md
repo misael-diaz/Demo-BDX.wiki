@@ -12,3 +12,9 @@ The HPC cluster uses modules so we need to load the MPI module that we want to u
 ```
 module load mpich/3.1.4
 ```
+
+To build LAMMPS from source all we had to do was to use GNU Make:
+
+```
+make mpi
+```
