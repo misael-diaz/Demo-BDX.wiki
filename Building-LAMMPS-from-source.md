@@ -16,5 +16,7 @@ module load mpich/3.1.4
 To build LAMMPS from source all we had to do was to use GNU Make:
 
 ```
-make mpi
+make mode=shared mpi -j 8
 ```
+
+where shared means that the library is linked during runtime, note that we requested 8 threads to speed up the compilation. (To build the static library just omit the mode because this is the default.)
