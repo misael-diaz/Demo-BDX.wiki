@@ -21,4 +21,4 @@ make mode=shared -j 8 mpi
 
 where shared means that the library is linked during runtime, note that we requested 8 threads to speed up the compilation. (To build the static library just omit the mode because this is the default.)
 
-Upon a successful build the LAMMPS executable can be found in `lammps/src/lmp_mpi` and the shared library can be found in `lammps/Obj_shared_mpi/liblammps_mpi.so`.
+Upon a successful build the LAMMPS executable can be found in `lammps/src/lmp_mpi` and the shared library can be found in `lammps/src/Obj_shared_mpi/liblammps_mpi.so`.
