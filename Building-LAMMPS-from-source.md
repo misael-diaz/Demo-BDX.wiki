@@ -1,0 +1,1 @@
+These are the steps that were performed to install LAMMPS in the HPC cluster. Do not use this as a guide to install anywhere instead consult LAMMPS [documentation](https://docs.lammps.org/Build.html). I am writing this only for documentation purposes.
