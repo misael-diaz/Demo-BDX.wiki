@@ -1,5 +1,12 @@
 These are the steps that were performed to install LAMMPS in the HPC cluster. Do not use this as a guide to install anywhere instead consult LAMMPS [documentation](https://docs.lammps.org/Build.html). I am writing this only for documentation purposes.
 
+We start by cloning the LAMMPS GitHub repository via:
+
+```
+git clone git@github.com:lammps/lammps.git
+```
+
+LAMMPS requires MPI so we have to make sure that it is available during compilation.
 The HPC cluster uses modules so we need to load the MPI module that we want to use to build LAMMPS, I prefer MPICH's MPI implementation so I used the following command to load it:
 
 ```
